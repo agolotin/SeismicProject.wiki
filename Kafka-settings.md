@@ -5,3 +5,5 @@ In the future the process will be automated, but as of now, follow the instructi
 3. Create a new topic: `kafka-topics.sh --create --zookeeper localhost:2181 --replication-factor 1 --partitions 1 --topic test`  
 * Replication factor tag is for you to specify how many servers you are running. If you are running more that 1 then all of the data will be replicated on each server.  
 * Partition tag specifies how many partitions you want to have per topic.
+
+###### [Home](https://github.com/agolotin/SeismicProject/wiki)
