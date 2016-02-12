@@ -8,5 +8,5 @@ Before building the project make sure you have Apache Maven installed. You have 
 ##### [Build Maven Project](https://github.com/agolotin/SeismicProject/wiki/Build-Maven)
 ##### [Start Ignite server node](https://github.com/agolotin/SeismicProject/wiki/Ignite-server)
 ##### [Start Kafka Consumer](https://github.com/agolotin/SeismicProject/wiki/Kafka-consumer)
-##### [Start Ignite Query](https://github.com/agolotin/SeismicProject/wiki/Ignite-query)
 ##### [Run Kafka Producer](https://github.com/agolotin/SeismicProject/wiki/Kafka-producer)
+##### [Start Ignite Query](https://github.com/agolotin/SeismicProject/wiki/Ignite-query)
