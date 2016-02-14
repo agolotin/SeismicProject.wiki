@@ -4,3 +4,4 @@ The main method for running a consumer group is in `main.java.consumer.ConsumerR
 
 To start the consumer group from the command line run `java -cp target/SeismicProject-0.0.3.jar main.java.consumer.ConsumerRun`
 
+###### [Home](https://github.com/agolotin/SeismicProject/wiki)
