@@ -2,6 +2,6 @@ Sometime in the near future there will be an input file that will be passed as a
 
 The main method for running a consumer group is in `main.java.consumer.ConsumerRun`
 
-To start the consumer group from the command line run `java -cp target/SeismicProject-0.0.3.jar main.java.consumer.ConsumerRun`
+To start the consumer group from the command line run `java -cp target/SeismicProject-X.X.X.jar main.java.consumer.ConsumerRun`
 
 ###### [Home](https://github.com/agolotin/SeismicProject/wiki)
